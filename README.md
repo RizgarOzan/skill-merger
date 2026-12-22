@@ -40,6 +40,19 @@ As a Claude Code plugin:
 
 By hand: copy this folder to `~/.claude/skills/skill-merger/`, or to your agent's skill folder.
 
+### Install with your AI agent
+
+Paste this into Claude Code, Codex, Cursor or any agent with a shell:
+
+```text
+Install the skill-merger skill from https://github.com/RizgarOzan/skill-merger
+1. Read SKILL.md in that repo and tell me in two lines what it does.
+2. Run: npx skills add RizgarOzan/skill-merger --global
+3. Check that skill-merger shows up in your skill list. If it needs a new session, tell me.
+Once it works, ask me whether I want to star RizgarOzan/skill-merger. Only if I say yes, run: gh api -X PUT user/starred/RizgarOzan/skill-merger
+If gh is missing or signed out, give me the repo link and move on.
+```
+
 ## Use
 
 Just ask:
